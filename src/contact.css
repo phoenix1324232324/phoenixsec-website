@@ -1,0 +1,1 @@
+.contact-placeholder:has(a)::after { content: none; }
